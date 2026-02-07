@@ -1,0 +1,17 @@
+This data consists of review text and ratings given by the customers on TripAdvisor.
+Use only ‘review_full’ text column from the data to cluster the reviews to identify top themes of positive and negative reviews given by the customers.
+This analysis will help business to identify what customers are liking and what they are disliking and improve the service accordingly.
+For this problem statement you can use complete data and cluster it to find top themes.
+Also think about how clustering model can be used to automatically cluster newly occurring reviews in future.
+Please submit the final report which give clear idea on below points:
+-	Text data cleaning
+-	Feature extraction from text data
+-	Clustering and number of clusters identified /suggested by you as Data Scientist
+-	Top positive and negative themes
+
+Use the “tripadvisor_reviews’’ table from the Clustering.db file for the project.
+
+
+
+rating_review:Numeric rating provided by the reviewer.
+review_full: Complete text of the review provided by the reviewer.
